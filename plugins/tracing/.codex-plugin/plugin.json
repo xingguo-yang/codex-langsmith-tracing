@@ -1,0 +1,29 @@
+{
+  "name": "tracing",
+  "version": "0.5.0",
+  "description": "Traces Codex conversations to LangSmith, including subagent and tool executions",
+  "author": {
+    "name": "LangChain",
+    "email": "support@langchain.com",
+    "url": "https://www.langchain.com"
+  },
+  "homepage": "https://github.com/langchain-ai/langsmith-codex-plugins#readme",
+  "repository": "https://github.com/langchain-ai/langsmith-codex-plugins",
+  "license": "MIT",
+  "keywords": ["codex", "hooks", "langsmith", "observability", "tracing"],
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Tracing",
+    "shortDescription": "Trace Codex sessions to LangSmith",
+    "longDescription": "Traces Codex sessions to LangSmith with full observability: model calls, tool and shell executions, and subagent threads",
+    "developerName": "LangChain",
+    "category": "Coding",
+    "capabilities": ["Read"],
+    "websiteURL": "https://www.langchain.com/langsmith",
+    "privacyPolicyURL": "https://www.langchain.com/privacy-policy",
+    "termsOfServiceURL": "https://www.langchain.com/terms-of-service",
+    "defaultPrompt": [],
+    "brandColor": "#0E7C66",
+    "screenshots": []
+  }
+}
