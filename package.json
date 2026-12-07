@@ -1,0 +1,60 @@
+{
+  "name": "@langchain/langsmith-codex-plugins",
+  "version": "0.0.0",
+  "description": "OpenAI Codex Plugins for LangSmith",
+  "keywords": [
+    "codex",
+    "langsmith",
+    "openai"
+  ],
+  "homepage": "https://github.com/langchain-ai/langsmith-codex-plugins#readme",
+  "bugs": {
+    "url": "https://github.com/langchain-ai/langsmith-codex-plugins/issues"
+  },
+  "license": "MIT",
+  "author": "LangChain",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/langchain-ai/langsmith-codex-plugins.git"
+  },
+  "files": [
+    ".codex-plugin",
+    "hooks",
+    "dist",
+    "README.md"
+  ],
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown --config plugins/tracing/tsdown.config.ts",
+    "build:binary": "langsmith-plugin-binary build",
+    "sign:binary": "langsmith-plugin-binary sign",
+    "test": "vitest",
+    "test:binary": "vitest run plugins/tracing/test/binary.test.ts plugins/tracing/test/build-binary.test.ts",
+    "test:hooks": "vitest run plugins/tracing/test/hook-command.test.ts",
+    "format": "oxfmt",
+    "lint": "pnpm run lint:oxfmt && pnpm run lint:tsc && pnpm run lint:dist",
+    "lint:oxfmt": "oxfmt --check",
+    "lint:tsc": "tsc --noEmit",
+    "lint:dist": "pnpm run build && git diff --exit-code -- plugins/tracing/dist/index.mjs"
+  },
+  "dependencies": {
+    "langsmith": "^0.11.6",
+    "uuid": "^14.0.2"
+  },
+  "devDependencies": {
+    "@langchain/plugins-base": "0.7.3",
+    "@types/node": "^26.6.4",
+    "memfs": "^4.80.0",
+    "oxfmt": "^0.71.0",
+    "tsdown": "^0.23.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.33.0"
+}
