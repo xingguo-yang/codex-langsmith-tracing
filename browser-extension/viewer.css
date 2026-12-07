@@ -1,0 +1,15 @@
+[data-codex-native-active] > :not(.codex-native-view) { display: none !important; }
+.codex-native-view { padding: 0.75rem; border: 1px solid #8885; border-radius: 0.4rem; }
+.codex-native-view pre { max-height: 65vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.55 ui-monospace, monospace; }
+.codex-native-view button { display: block; margin-left: auto; font-size: 12px; }
+.codex-json-tree { max-height: 65vh; overflow: auto; padding-inline-start: 1rem; font: 12px/1.55 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.codex-json-tree summary { display: list-item; cursor: pointer; list-style: disclosure-closed outside; }
+.codex-json-tree details[open] > summary { list-style-type: disclosure-open; }
+.codex-json-tree details[open] > summary > .codex-fold-preview { display: none; }
+.codex-json-children { margin-inline-start: 2ch; }
+.codex-native-view textarea { width: 100%; }
+.codex-thread-heading { display: flex; align-items: center; gap: .45rem; width: 100%; padding: .4rem .6rem; text-align: start; font: inherit; font-weight: 600; color: inherit; cursor: pointer; }
+.codex-thread-heading::before { content: "▾"; width: 1ch; }
+.codex-thread-heading[aria-expanded="false"]::before { content: "▸"; }
+.codex-thread-tree { margin-inline-start: .75rem; border-inline-start: 1px solid #8885; }
+.codex-thread-collapsed { display: none !important; }

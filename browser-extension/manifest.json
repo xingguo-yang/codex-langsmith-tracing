@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Codex native payloads for LangSmith",
+  "version": "1.2.0",
+  "description": "Show the recorded Codex request or response in LangSmith JSON and Plain views.",
+  "content_scripts": [{
+    "matches": ["https://smith.langchain.com/*"],
+    "js": ["viewer.js"],
+    "css": ["viewer.css"],
+    "world": "MAIN",
+    "run_at": "document_idle"
+  }]
+}
