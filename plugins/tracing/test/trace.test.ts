@@ -201,7 +201,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               }),
             },
           },
-          run`openai.codex.turn:1`({
+          run`openai.codex.model:1`({
             run_type: "llm",
             inputs: {
               messages: expect.arrayContaining([
@@ -296,7 +296,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               ]),
             },
           }),
-          run`openai.codex.turn:5`({
+          run`openai.codex.model:5`({
             run_type: "llm",
             outputs: {
               messages: expect.arrayContaining([
@@ -358,7 +358,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               ]),
             },
           }),
-          run`openai.codex.turn:8`({
+          run`openai.codex.model:8`({
             run_type: "llm",
             outputs: {
               messages: expect.arrayContaining([
@@ -404,7 +404,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               ]),
             },
           }),
-          run`openai.codex.turn:10`({
+          run`openai.codex.model:10`({
             run_type: "llm",
             outputs: {
               messages: expect.arrayContaining([
@@ -464,7 +464,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               ]),
             },
           }),
-          run`openai.codex.turn:13`({
+          run`openai.codex.model:13`({
             run_type: "llm",
             outputs: {
               messages: expect.arrayContaining([
@@ -569,7 +569,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               }),
             },
           },
-          run`openai.codex.turn:1`({
+          run`openai.codex.model:1`({
             run_type: "llm",
             inputs: {
               messages: expect.arrayContaining([
@@ -694,7 +694,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               }),
             },
           },
-          run`openai.codex.turn:1`({
+          run`openai.codex.model:1`({
             run_type: "llm",
             outputs: {
               messages: expect.arrayContaining([
@@ -747,7 +747,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
             },
           }),
           run`spawn_agent:3`({ run_type: "tool" }),
-          run`openai.codex.turn:4`({
+          run`openai.codex.model:4`({
             run_type: "llm",
             outputs: {
               messages: expect.arrayContaining([
@@ -828,7 +828,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
                 }),
               },
             },
-            run`openai.codex.turn:8`({
+            run`openai.codex.model:8`({
               run_type: "llm",
               outputs: {
                 messages: expect.arrayContaining([
@@ -874,7 +874,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
                 }),
               },
             },
-            run`openai.codex.turn:10`({
+            run`openai.codex.model:10`({
               run_type: "llm",
               outputs: {
                 messages: expect.arrayContaining([
@@ -918,7 +918,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
                 ]),
               },
             }),
-            run`openai.codex.turn:12`({
+            run`openai.codex.model:12`({
               run_type: "llm",
               outputs: {
                 messages: expect.arrayContaining([
@@ -944,7 +944,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               },
             }),
           ),
-          run`openai.codex.turn:13`({
+          run`openai.codex.model:13`({
             run_type: "llm",
             extra: {
               metadata: expect.objectContaining({
@@ -972,7 +972,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               ]),
             },
           }),
-          run`openai.codex.turn:15`({
+          run`openai.codex.model:15`({
             run_type: "llm",
             extra: {
               metadata: expect.objectContaining({
@@ -1000,7 +1000,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
               ]),
             },
           }),
-          run`openai.codex.turn:17`({
+          run`openai.codex.model:17`({
             run_type: "llm",
             extra: {
               metadata: expect.objectContaining({
@@ -1014,7 +1014,7 @@ it.each([{ makeTurnIncomplete: true }, { makeTurnIncomplete: false }])(
           }),
           run`close_agent:18`({ run_type: "tool" }),
           run`close_agent:19`({ run_type: "tool" }),
-          run`openai.codex.turn:20`({
+          run`openai.codex.model:20`({
             run_type: "llm",
             outputs: {
               messages: expect.arrayContaining([
