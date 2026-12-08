@@ -25807,7 +25807,7 @@ function postModelRun(context, fullMessages, output, observed, native) {
 	};
 	const llmChild = createRunTree({
 		id: options.nextRunId(),
-		name: "openai.codex.turn",
+		name: "openai.codex.model",
 		run_type: "llm",
 		start_time: outputStartTime,
 		end_time: outputEndTime,
